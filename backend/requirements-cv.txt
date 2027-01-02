@@ -1,0 +1,9 @@
+# Optional Production CV, GPU & Distributed Infrastructure Dependencies
+# Install with: uv pip install -r requirements-cv.txt
+opencv-python-headless>=4.10.0.84
+ultralytics>=8.3.0
+torch>=2.4.0
+xgboost>=2.1.1
+psycopg[binary]>=3.2.3
+redis>=5.2.0
+onvif-zeep>=0.2.12
